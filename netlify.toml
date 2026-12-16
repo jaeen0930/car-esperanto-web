@@ -1,7 +1,8 @@
 [[headers]]
   for = "/*"
   [headers.values]
-    X-Frame-Options = "SAMEORIGIN"
+    # Allow embedding only on this site and on Jaeeun Jung's portfolio
+    Content-Security-Policy = "frame-ancestors 'self' https://jaeeun.work https://www.jaeeun.work https://jaeeun-jung.netlify.app https://main--jaeeun-jung.netlify.app"
 
 [[headers]]
   for = "/assets/*"
